@@ -686,9 +686,9 @@ export const SHOPS: Shop[] = [
     ],
   },
    {
-    id: 'HOTEL-NAWFAL',
+    id: 'HOTEL-NOUFAL',
     categoryType: 'restaurant',
-    name: 'Hotel Nawfal',
+    name: 'Hotel Noufal',
     tagline: 'advertisement menu. It will come 15% extra charge.',
     address: 'Anaimalai',
     rating: 4.7,
