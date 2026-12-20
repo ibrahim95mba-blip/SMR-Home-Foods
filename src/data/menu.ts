@@ -389,7 +389,7 @@ export const SHOPS: Shop[] = [
         items: [
           { id: 'mt-ml1', name: 'Hot Milo', description: 'Hot chocolate malt drink', price: 60, qty: '1 Cup', image: '/hotmilo.jpg' },
           { id: 'mt-ml2', name: 'Cold Milo', description: 'Chilled Milo drink', price: 90, qty: '1 Glass', image: '/coldmilo.jpg' },
-          { id: 'mt-ml3', name: 'Bournvita', description: 'Health malt drink', price: 60, qty: '1 Cup', image: '/bournvita.jpg' }
+          
         ]
       },
       {
@@ -681,6 +681,67 @@ export const SHOPS: Shop[] = [
           { id: 'hna-ms4', name: 'Blackcurrant Milk Shake', description: 'Fruity blackcurrant milkshake', price: 140, qty: '1 Glass', image: '/blackcurrantmilkshake.jpg' },
           { id: 'hna-ms6', name: 'Chocolate Milk Shake', description: 'Rich chocolate milkshake', price: 140, qty: '1 Glass', image: '/cholateshake.png' },
           { id: 'hna-ms7', name: 'Oreo Milk Shake', description: 'Crunchy Oreo cookie milkshake', price: 150, qty: '1 Glass', image: '/oreoshake.png' },
+        ],
+      },
+    ],
+  },
+   {
+    id: 'HOTEL-NAWFAL',
+    categoryType: 'restaurant',
+    name: 'Hotel Nawfal',
+    tagline: 'advertisement menu. It will come 15% extra charge.',
+    address: 'Anaimalai',
+    rating: 4.7,
+    coverImage: '/hotel-nawfal.png',
+    deliveryNote: 'open time 12:30pm to 10:00pm - Hot & fresh food delivered within 30 min',
+    categories: [
+      {
+        id: 'biriyani',
+        label: 'Biriyani',
+        items: [
+          { id: 'hn-b1', name: 'Chicken Biriyani', description: 'Aromatic spiced chicken biriyani', price: 150, qty: '1 Plate', image: px('12737656') },
+          { id: 'hn-b2', name: 'Egg Biriyani', description: 'Spiced biriyani served with boiled egg', price: 115, qty: '1 Plate', image: px('35071825') },
+          { id: 'hn-b3', name: 'Empty Biriyani', description: 'Kuska biriyani with salna and raita', price: 105, qty: '1 Plate', image: px('3926133') },
+        ],
+      },
+      {
+        id: 'tiffin',
+        label: 'Tiffin',
+        items: [
+          { id: 'hn-t1', name: 'Parotta', description: '(2 pcs),Flaky layered parottas with salna', price: 50, qty: '2 Pcs', image: px('35071820') },
+          { id: 'hn-t2', name: 'Chapathi', description: '(2 pcs),Soft wheat chapathis', price: 60, qty: '2 Pcs', image: px('20408462') },
+          { id: 'hn-t3', name: 'Dosa', description: '(2 pcs),Crispy South Indian dosas with sambar and chutney', price: 60, qty: '2 Pcs', image: px('20422123') },
+          { id: 'hn-t4', name: 'Roast', description: '(1 pc),Crispy golden roast dosa', price: 50, qty: '1 Pc', image: px('20422133') },
+          { id: 'hn-t5', name: 'Egg Roast', description: '(1 pc),Crispy roast topped with beaten egg', price: 70, qty: '1 Pc', image: px('12737663') },
+          { id: 'hn-t6', name: 'Onion Roast', description: '(1 pc),Crispy roast topped with chopped onions', price: 70, qty: '1 Pc', image: px('20422129') },
+          { id: 'hn-t7', name: 'Uthappam ', description: '(1 pc),Thick soft savory uthappam', price: 50, qty: '1 Pc', image: px('20422126') },
+          { id: 'hn-t9', name: 'Chilly Parotta', description: 'Spicy tossed parotta pieces with masala', price: 100, qty: '1 Plate', image: px('36870963') },
+          { id: 'hn-t10', name: 'Egg Kothu Parotta', description: 'Shredded parotta stir-fried with egg and masala', price: 115, qty: '1 Plate', image: px('35071814') },
+          { id: 'hn-t11', name: 'Chicken Kothu Parotta', description: 'Shredded parotta stir-fried with chicken and masala', price: 185, qty: '1 Plate', image:'/chickenkothuparotta.jpg' },
+          { id: 'hn-t13', name: 'Elai Parotta', description: 'Banana leaf wrapped parotta roast', price: 160, qty: '1 Plate', image: px('8859972') },
+        ],
+      },
+      {
+        id: 'chinese',
+        label: 'Chinese',
+        items: [
+          { id: 'hn-c1', name: 'Chicken Rice', description: 'Wok-tossed chicken fried rice', price: 105, qty: '1 Plate', image: px('7758253') },
+          { id: 'hn-c2', name: 'Egg Rice', description: 'Classic scrambled egg fried rice', price: 90, qty: '1 Plate', image: px('39831701') },
+          { id: 'hn-c3', name: 'Veg Rice', description: 'Mixed vegetable wok fried rice', price: 80, qty: '1 Plate', image: px('35071826') },
+          { id: 'hn-c4', name: 'Chicken Noodles', description: 'Stir-fried chicken noodles', price: 105, qty: '1 Plate', image: px('8983416') },
+          { id: 'hn-c5', name: 'Egg Noodles', description: 'Savory egg noodles', price: 90, qty: '1 Plate', image: px('37165674') },
+          { id: 'hn-c6', name: 'Veg Noodles', description: 'Classic vegetable stir-fried noodles', price: 80, qty: '1 Plate', image: px('14457500') },
+        ],
+      },
+      {
+        id: 'side-dish',
+        label: 'Side Dish',
+        items: [
+          { id: 'hn-s1', name: 'Chicken Chilly', description: 'Spicy fried chicken chilli starter', price: 90, qty: '1 Plate', image: px('7353388') },
+          { id: 'hn-s2', name: 'Chicken Boneless Chilly', description: 'Crispy boneless chilli chicken', price: 115, qty: '1 Plate', image: px('7353388') },
+          { id: 'hn-s3', name: 'Beef Chilly', description: 'Spicy tossed beef chilli', price: 90, qty: '1 Plate', image: px('8973353') },
+          { id: 'hn-s4', name: 'Beef Fry', description: 'Traditional roasted beef fry', price: 105, qty: '1 Plate', image: px('34429575') },
+          { id: 'hn-s5', name: 'Chicken Fry', description: 'Crispy spiced chicken fry', price: 105, qty: '1 Plate', image: px('37180957') },
         ],
       },
     ],
