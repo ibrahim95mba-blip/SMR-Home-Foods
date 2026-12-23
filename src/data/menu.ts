@@ -737,8 +737,8 @@ export const SHOPS: Shop[] = [
         id: 'side-dish',
         label: 'Side Dish',
         items: [
-          { id: 'hn-s1', name: 'Chicken Chilly', description: 'Spicy fried chicken chilli starter', price: 90, qty: '1 Plate', image: px('7353388') },
-          { id: 'hn-s2', name: 'Chicken Boneless Chilly', description: 'Crispy boneless chilli chicken', price: 115, qty: '1 Plate', image: px('7353388') },
+          { id: 'hn-s1', name: 'Chicken Chilly', description: 'Spicy fried chicken chilli starter', price: 100, qty: '1 Plate', image: px('7353388') },
+          { id: 'hn-s2', name: 'Chicken Boneless Chilly', description: 'Crispy boneless chilli chicken', price: 130, qty: '1 Plate', image: px('7353388') },
           { id: 'hn-s3', name: 'Beef Chilly', description: 'Spicy tossed beef chilli', price: 90, qty: '1 Plate', image: px('8973353') },
           { id: 'hn-s4', name: 'Beef Fry', description: 'Traditional roasted beef fry', price: 105, qty: '1 Plate', image: px('34429575') },
           { id: 'hn-s5', name: 'Chicken Fry', description: 'Crispy spiced chicken fry', price: 105, qty: '1 Plate', image: px('37180957') },

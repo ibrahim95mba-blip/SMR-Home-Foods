@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { CartProvider } from '@/context/CartContext';
 import { AuthProvider, useAuth } from '@/context/AuthContext';
 import Header from '@/components/Header';
@@ -14,6 +14,7 @@ import AdminLogin from '@/components/AdminLogin';
 import { Loader2, ChevronLeft } from 'lucide-react';
 import type { ShopCategoryType } from '@/data/menu';
 import { getShopById } from '@/data/menu';
+import { DirectGalleryStoryUpload } from '@/components/AdminStories';
 
 type Page = 'menu' | 'orders';
 type BrowseView = 'categories' | 'shops' | 'menu';
@@ -26,6 +27,7 @@ function AppContent() {
   const [browseView, setBrowseView] = useState<BrowseView>('categories');
   const [selectedCategory, setSelectedCategory] = useState<ShopCategoryType | null>(null);
   const [selectedShopId, setSelectedShopId] = useState<string | null>(null);
+  const isAdmin = session?.user?.email?.toLocaleLowerCase() === 'smrhomefood@gmail.com';
 
   const handleCheckout = () => {
     setCartOpen(false);
@@ -52,10 +54,38 @@ function AppContent() {
     }
   };
 
+   useEffect(() => {
+    let hiddenAt = 0;
+
+    const resetToStart = () => {
+      setPage('menu');
+      setBrowseView('categories');
+      setSelectedCategory(null);
+      setSelectedShopId(null);
+      window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+    };
+
+    const handleVisibilityChange = () => {
+      if (document.visibilityState === 'hidden') {
+        hiddenAt = Date.now();
+      } else if (document.visibilityState === 'visible') {
+        if (Date.now() - hiddenAt > 3000) {
+          resetToStart();
+        }
+      }
+    };
+
+    document.addEventListener('visibilitychange', handleVisibilityChange);
+    return () => document.removeEventListener('visibilitychange', handleVisibilityChange);
+  }, []);
+
+
   return (
     <div className="min-h-screen bg-black text-white">
       <Header onCartClick={() => setCartOpen(true)} page={page} onPageChange={handlePageChange} />
-
+      <div className="max-w-5xl mx-auto px-4 pt-3">
+        <DirectGalleryStoryUpload isAdmin={true} />
+        </div>
       <main className="max-w-5xl mx-auto px-4 py-4">
         {page === 'menu' ? (
           <>
