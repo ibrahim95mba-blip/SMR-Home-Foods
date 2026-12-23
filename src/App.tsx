@@ -14,7 +14,7 @@ import AdminLogin from '@/components/AdminLogin';
 import { Loader2, ChevronLeft } from 'lucide-react';
 import type { ShopCategoryType } from '@/data/menu';
 import { getShopById } from '@/data/menu';
-import { DirectGalleryStoryUpload } from '@/components/AdminStories';
+
 
 type Page = 'menu' | 'orders';
 type BrowseView = 'categories' | 'shops' | 'menu';
@@ -85,9 +85,6 @@ function AppContent() {
   return (
     <div className="min-h-screen bg-black text-white">
       <Header onCartClick={() => setCartOpen(true)} page={page} onPageChange={handlePageChange} />
-      <div className="max-w-5xl mx-auto px-4 pt-3">
-        <DirectGalleryStoryUpload isAdmin={true} />
-        </div>
       <main className="max-w-5xl mx-auto px-4 py-4">
         {page === 'menu' ? (
           <>
