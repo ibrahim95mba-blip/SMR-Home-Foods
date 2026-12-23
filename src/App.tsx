@@ -34,27 +34,7 @@ function AppContent() {
     setCheckoutOpen(true);
   };
 
-  if (loading) {
-    return (
-      <div className="min-h-screen bg-black flex items-center justify-center">
-        <Loader2 className="w-8 h-8 text-yellow-400 animate-spin" strokeWidth={2.5} />
-      </div>
-    );
-  }
-
-  const ordersPage = <OrdersPage />;
-  const selectedShop = selectedShopId ? getShopById(selectedShopId) : null;
-
-  const handlePageChange = (newPage: Page) => {
-    setPage(newPage);
-    if (newPage === 'menu') {
-      setBrowseView('categories');
-      setSelectedCategory(null);
-      setSelectedShopId(null);
-    }
-  };
-
-   useEffect(() => {
+  useEffect(() => {
     let hiddenAt = 0;
 
     const resetToStart = () => {
@@ -78,6 +58,28 @@ function AppContent() {
     document.addEventListener('visibilitychange', handleVisibilityChange);
     return () => document.removeEventListener('visibilitychange', handleVisibilityChange);
   }, []);
+
+  if (loading) {
+    return (
+      <div className="min-h-screen bg-black flex items-center justify-center">
+        <Loader2 className="w-8 h-8 text-yellow-400 animate-spin" strokeWidth={2.5} />
+      </div>
+    );
+  }
+
+  const ordersPage = <OrdersPage />;
+  const selectedShop = selectedShopId ? getShopById(selectedShopId) : null;
+
+  const handlePageChange = (newPage: Page) => {
+    setPage(newPage);
+    if (newPage === 'menu') {
+      setBrowseView('categories');
+      setSelectedCategory(null);
+      setSelectedShopId(null);
+    }
+  };
+
+   
 
 
   return (
